@@ -4,8 +4,6 @@
 The AI Phishing Detection System is a machine learning-based web application that detects whether a given message is **phishing (malicious)** or **safe (legitimate)**.  
 It uses Natural Language Processing (NLP) techniques to analyze text and classify it in real-time.
 
----
-
 ## 🚀 Features
 - Detects phishing messages using AI
 - Simple and user-friendly web interface
