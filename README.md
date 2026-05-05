@@ -11,8 +11,6 @@ It uses Natural Language Processing (NLP) techniques to analyze text and classif
 - Built using Machine Learning and NLP
 - Easy to run and deploy
 
----
-
 ## 🧠 Technologies Used
 - Python
 - Scikit-learn
