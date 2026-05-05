@@ -18,8 +18,6 @@ It uses Natural Language Processing (NLP) techniques to analyze text and classif
 - Flask (Web Framework)
 - HTML & CSS (Frontend)
 
----
-
 ## 📁 Project Structure
 phishing-detector/
 │
