@@ -61,9 +61,6 @@ python app.py
 
 http://127.0.0.1:5000/
 
-
----
-
 ## 🧪 Example Inputs
 
 ### 🔴 Phishing Messages
@@ -76,15 +73,11 @@ http://127.0.0.1:5000/
 - "Call me when you are free"
 - "Project deadline is next week"
 
----
-
 ## 🎯 How It Works
 1. The dataset is used to train a machine learning model.
 2. Text is converted into numerical form using TF-IDF.
 3. The model learns patterns of phishing vs safe messages.
 4. User input is analyzed and classified in real-time.
-
----
 
 ## 🔮 Future Improvements
 - Add URL detection
@@ -93,12 +86,8 @@ http://127.0.0.1:5000/
 - Deploy on cloud (Render / Railway)
 - Add confidence score
 
----
-
 ## 👨‍💻 Author
 Jemini Verma
-
----
 
 ## 📌 Conclusion
 This project demonstrates how AI and cybersecurity can be combined to detect phishing attacks and improve online safety.
